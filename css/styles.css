@@ -1,0 +1,10 @@
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+@media (min-width: 800px){
+  .container {
+    width: 800px;
+  }
+}
